@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mascara JS</title>
+</head>
+<body>
+    <div class="wrapper">
+<div>
+      <label>Tel</label>
+         <input type="tel" placeholder="(xx)x xxxx-xxxx" id="telefone"  oninput=mascara_telefone() maxlength="14">
+ </div>
+<div>  
+      <label for="dinheiro"> R$ </label>
+         <input type="text" placeholder="R$" id="dinheiro"  onkeyup=moeda(this) >
+</div>
+<div>
+      <label>CEP</label>
+         <input type="text" id="cep" oninput=mascara_cep() maxlength="10">
+</div>
+</div>
+</body>
+</html>
